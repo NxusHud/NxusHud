@@ -22,7 +22,7 @@ Minimal, monochrome Windows HUD & gaming utility (`#09090B` UI). Includes a live
 ![App](https://img.shields.io/badge/App-v1.8.0-27272A?style=flat-square&labelColor=09090B)
 ![Closed Source](https://img.shields.io/badge/Closed_Source-27272A?style=flat-square&labelColor=09090B)
 
-*(Tip: drop 2–3 screenshots from your `Nexus` repo here in a `<table>` just like the example once you want previews on your profile too.)*
+
 
 ---
 
