@@ -18,8 +18,8 @@ Building clean, distraction-free Windows utilities, overlays, and UI experiments
 Minimal, monochrome Windows HUD & gaming utility (`#09090B` UI). Includes a live crosshair creator with presets and global hotkeys, click sound + hold-to-repeat audio, desktop visuals, Spotify playback control, and free games/deals.
 
 ![Windows](https://img.shields.io/badge/Windows_10/11-27272A?style=flat-square&labelColor=09090B)
-![Demo](https://img.shields.io/badge/Demo-v1.0-27272A?style=flat-square&labelColor=09090B)
-![App](https://img.shields.io/badge/App-v1.8.0-27272A?style=flat-square&labelColor=09090B)
+![Demo](https://img.shields.io/badge/Demo-v1.9.6-27272A?style=flat-square&labelColor=09090B)
+![App](https://img.shields.io/badge/App-v1.9.6-27272A?style=flat-square&labelColor=09090B)
 ![Closed Source](https://img.shields.io/badge/Closed_Source-27272A?style=flat-square&labelColor=09090B)
 
 
